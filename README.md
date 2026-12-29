@@ -64,9 +64,6 @@ mosquitto
 uvicorn main:app --reload
 ```
 
-## 📌 Known Issues
-
-- _List the current problems here_
 
 ## 🔮 Future Improvements
 
